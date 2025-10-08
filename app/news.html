@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎙️ Estuary Radio News Desk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎙️ Estuary Radio News Desk</h1>
+  </header>
+
+  <!-- Tabs -->
+  <nav class="tabs">
+    <button class="tab active" data-target="news-container">📰 News</button>
+    <button class="tab" data-target="weather-container">🌦 Weather</button>
+    <button class="tab" data-target="travel-container">🚗 Travel</button>
+    <button class="tab" data-target="emergency-container">🚨 Emergency</button>
+    <button class="tab" data-target="sports-container">⚽ Sports</button>
+  </nav>
+
+  <main>
+    <section id="news-container" class="tab-content active"></section>
+    <section id="weather-container" class="tab-content"></section>
+    <section id="travel-container" class="tab-content"></section>
+    <section id="emergency-container" class="tab-content"></section>
+    <section id="sports-container" class="tab-content"></section>
+  </main>
+
+  <script src="news.js"></script>
+</body>
+</html>
